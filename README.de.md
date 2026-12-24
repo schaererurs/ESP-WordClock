@@ -6,6 +6,8 @@ Eine Wortuhr, die die Zeit **auf die Minute genau** in leuchtenden Wörtern anze
 
 **Druckdateien auf MakerWorld:** [Another WordClock, but with a Twist](https://makerworld.com/de/models/3904917-another-wordclock-but-with-a-twist)
 
+**CAD-Modell (Onshape, kostenloses Konto nötig):** [WordClock V2](https://cad.onshape.com/documents/524081d4386993180ff65376/w/650f58854794e5c33bc2d2f1/e/a972b659291db6572bb08591)
+
 ![WordClock](docs/images/wordclock.jpg)
 
 ## Funktionen

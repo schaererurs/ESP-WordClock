@@ -6,6 +6,8 @@ A word clock that tells the time **to the minute** in illuminated words, built f
 
 **Print files on MakerWorld:** [Another WordClock, but with a Twist](https://makerworld.com/en/models/3904917-another-wordclock-but-with-a-twist)
 
+**CAD model (Onshape, free account required):** [WordClock V2](https://cad.onshape.com/documents/524081d4386993180ff65376/w/650f58854794e5c33bc2d2f1/e/a972b659291db6572bb08591)
+
 ![WordClock](docs/images/wordclock.jpg)
 
 ## Features
