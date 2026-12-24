@@ -4,6 +4,8 @@
 
 A word clock that tells the time **to the minute** in illuminated words, built from an ESP32, a 16×16 WS2812B LED matrix and a 3D-printed enclosure.
 
+**Print files on MakerWorld:** [Another WordClock, but with a Twist](https://makerworld.com/en/models/3904917-another-wordclock-but-with-a-twist)
+
 ![WordClock](docs/images/wordclock.jpg)
 
 ## Features

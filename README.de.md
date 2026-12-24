@@ -4,6 +4,8 @@
 
 Eine Wortuhr, die die Zeit **auf die Minute genau** in leuchtenden Wörtern anzeigt, gebaut aus einem ESP32, einer 16×16-LED-Matrix (WS2812B) und einem Gehäuse aus dem 3D-Drucker.
 
+**Druckdateien auf MakerWorld:** [Another WordClock, but with a Twist](https://makerworld.com/de/models/3904917-another-wordclock-but-with-a-twist)
+
 ![WordClock](docs/images/wordclock.jpg)
 
 ## Funktionen
